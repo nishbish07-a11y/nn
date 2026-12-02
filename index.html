@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Made You Something ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+  <button id="music-toggle" class="music-btn" title="Toggle Music" aria-label="Toggle Music">🎵</button>
+
+  <!-- Floating Hearts Container -->
+  <div id="hearts-container"></div>
+
+  <!-- Main Card Container -->
+  <main class="card-wrapper" id="main-card">
+    <!-- Top Left Flower & Top Right Washi Tape -->
+    <div class="deco-flower">🌸</div>
+    <div class="deco-tape"></div>
+
+    <!-- SCREEN 1: SCRATCH CARD -->
+    <section class="screen active" id="screen-1">
+      <h1 class="script-title">I made you something...</h1>
+      <p class="subtitle">Scratch the card with your finger ♥</p>
+
+      <div class="scratch-box">
+        <div class="scratch-secret">
+          <span class="secret-text">I'm Sorry, please forgive me ♥</span>
+        </div>
+        <canvas id="scratch-canvas"></canvas>
+      </div>
+
+      <button id="reveal-btn" class="text-link">Reveal it for me</button>
+      <button id="scratch-continue" class="pill-btn hidden">Continue ♥</button>
+    </section>
+
+    <!-- SCREEN 2: HEY CUTIEPIE -->
+    <section class="screen" id="screen-2">
+      <div class="illustration-box pink-grad">
+        <!-- Cute Shy Bunny SVG -->
+        <div class="illustration-box pink-grad">
+  <img src="pic1.jpeg" alt="Cute picture" class="custom-img bounce" />
+</div>
+      </div>
+      <h2 class="script-title">Hey Cutiepie</h2>
+      <p class="body-text">Can we talk? i know i hurt you i accept my mistake please forgive me</p>
+      <button class="pill-btn next-btn" data-next="screen-3">Continue ♥</button>
+    </section>
+
+    <!-- SCREEN 3: I KNOW I HURT YOU -->
+    <section class="screen" id="screen-3">
+      <div class="illustration-box purple-grad">
+        <!-- Sad Corner Bunny SVG -->
+        <div class="illustration-box purple-grad">
+  <img src="pic2.jpg" alt="Sad picture" class="custom-img" />
+</div>
+      </div>
+      <p class="body-text">I know I hurt you... and I've been feeling bad about it.</p>
+      <button class="pill-btn next-btn" data-next="screen-4">Next ›</button>
+    </section>
+
+    <!-- SCREEN 4: LITTLE THINGS TO TELL YOU -->
+    <section class="screen" id="screen-4">
+      <h2 class="script-title">Little things I want to tell you...</h2>
+      <p class="subtitle">Tap each one</p>
+
+      <div class="tap-list">
+        <button class="tap-item peach-grad" data-msg="I'm sorry for the words that hurt you.">
+          <span class="heart-icon">♥</span>
+        </button>
+        <button class="tap-item pink-grad" data-msg="You are the best part of my days.">
+          <span class="heart-icon">♥</span>
+        </button>
+        <button class="tap-item purple-grad" data-msg="You mean so much to me.">
+          <span class="heart-icon">♥</span>
+        </button>
+      </div>
+
+      <button id="tap-continue" class="pill-btn hidden next-btn" data-next="screen-5">Continue ♥</button>
+    </section>
+
+    <!-- SCREEN 5: FROM MY HEART (GROWING FORGIVE BUTTON) -->
+    <section class="screen" id="screen-5">
+      <h2 class="script-title">From my heart...</h2>
+
+      <div class="illustration-box purple-grad">
+        <!-- Pleading Kitty SVG -->
+        <div class="illustration-box purple-grad">
+  <img src="pic3.jpeg" alt="Pleading picture" class="custom-img bounce" />
+</div>
+      </div>
+
+      <p class="body-text" id="forgive-prompt">Can you forgive me?</p>
+
+      <div class="forgive-actions">
+        <button id="forgive-btn" class="pill-btn forgive-btn">Forgive ♥</button>
+        <button id="not-yet-btn" class="secondary-pill">Not yet</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: FINAL LETTER -->
+    <section class="screen" id="screen-6">
+      <h2 class="script-title">Thank you for forgiving me ♥</h2>
+
+      <div class="letter-paper">
+        <div class="paperclip">📎</div>
+        <p id="typewriter-text" class="handwriting"></p>
+        <div class="lily-flower">🌺</div>
+      </div>
+
+      <button id="replay-btn" class="pill-btn">Replay ↻</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
